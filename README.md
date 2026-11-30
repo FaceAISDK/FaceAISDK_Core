@@ -16,10 +16,12 @@ FaceAISDK_iOS SDK是设备端可完全离线不需联网实现人脸录入、活
 
   ```
     # 1.在Podfile中添加如下依赖，请及时更新到最新版本
-    pod 'FaceAISDK_Core', :git => 'https://github.com/FaceAISDK/FaceAISDK_Core.git', :tag => '2026.06.25'
-    # pod 'FaceAISDK_Core', '2026.06.25'
+    pod 'FaceAISDK_Core', :git => 'https://github.com/FaceAISDK/FaceAISDK_Core.git', :tag => '2026.11.30.1'
+    # pod 'FaceAISDK_Core', '2026.11.30.1'
   ```
 
+
+从 `2026.11.30.1` 起，CocoaPods 会用宿主工程的 TensorFlowLiteSwift 编译 `Runtime/InterpreterRuntime.swift`，修复相册选脸时首次推理闪退。手动集成 XCFramework 时，请把该文件加入 App 的编译目标，并保留原有依赖和模型资源。
 
 ## 其他说明 
   

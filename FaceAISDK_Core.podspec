@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "FaceAISDK_Core"
-  s.version      = "2026.11.30"
+  s.version      = "2026.11.30.1"
   s.platform     = :ios, '15.5'
   s.summary      = "on_device Face Recognition 、 Liveness detection"
   s.homepage     = "https://github.com/FaceAISDK/FaceAISDK_Core"
@@ -14,7 +14,9 @@ Pod::Spec.new do |s|
   # 上传发布（调试不需要）  pod trunk push FaceAISDK_Core.podspec --skip-import-validation
   # 更新 pod install --repo-update
 
-  s.swift_versions = ['5.9', '6.0', '6.1', '6.2', '6.3']
+  s.swift_version = '5.0'
+  s.module_name = 'FaceAISDKInferenceSupport'
+  s.source_files = 'Runtime/*.swift'
   s.static_framework = true #通常建议作为静态框架
 
   # --- 依赖配置 ---
@@ -35,8 +37,6 @@ Pod::Spec.new do |s|
   
   s.pod_target_xcconfig = {
     'OTHER_LDFLAGS' => '-lc++ -ObjC', # 确保链接器能找到 C++ 符号
-    'BUILD_LIBRARY_FOR_DISTRIBUTION' => 'YES',
-    'OTHER_SWIFT_FLAGS' => '-Xfrontend -enable-library-evolution',
     'SKIP_INSTALL' => 'NO',
     # 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'arm64'
   }
