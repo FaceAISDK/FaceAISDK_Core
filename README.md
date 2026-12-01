@@ -16,8 +16,8 @@ FaceAISDK_iOS SDK是设备端可完全离线不需联网实现人脸录入、活
 
   ```
     # 1.在Podfile中添加如下依赖，请及时更新到最新版本
-    pod 'FaceAISDK_Core', :git => 'https://github.com/FaceAISDK/FaceAISDK_Core.git', :tag => '2026.11.30.2'
-    # pod 'FaceAISDK_Core', '2026.11.30.2'
+    pod 'FaceAISDK_Core', :git => 'https://github.com/FaceAISDK/FaceAISDK_Core.git', :tag => '2026.12.01'
+    # pod 'FaceAISDK_Core', '2026.12.01'
   ```
 
 
